@@ -136,6 +136,7 @@ Country and location-specific reference data for markets, land records, and grow
 - [OperationsCenterAPI-OAuth2-Java-Example](https://github.com/JohnDeere/OperationsCenterAPI-OAuth2-Java-Example) - Java example for the John Deere Operations Center API.
 - [OperationsCenterAPI-OAuth2-NodeJS-Example](https://github.com/JohnDeere/OperationsCenterAPI-OAuth2-NodeJS-Example) - Node.js example for the John Deere Operations Center API.
 - [OperationsCenterAPI-OAuth2-Python-Example](https://github.com/JohnDeere/OperationsCenterAPI-OAuth2-Python-Example) - Python example for the John Deere Operations Center API.
+- - [SaatPilot botanical synonyms](https://github.com/saatpilot/botanical-synonyms) - MIT-licensed Python library and command-line tool that looks up botanical synonyms, accepted names and family via Catalogue of Life and English common names via GBIF, and detects scientific plant names in text.
 - [SampleData](https://github.com/JohnDeere/SampleData) - Sample datacards, shapefiles, and other files you can use for testing.
 - [SencropAPI-JavaScript-Client](https://github.com/sencrop/sencrop-js-api-client) - Sencrop API Javascript client implementation. Read and manage Sencrop weather stations.
 - [Tilth](https://www.tilth.uk/data) - Free daily UK fertiliser price index API for nine grades, CC BY 4.0 licensed.

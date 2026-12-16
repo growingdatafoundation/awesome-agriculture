@@ -51,6 +51,7 @@ Contributions welcome! Please follow the [contributing guidelines](https://githu
 - [farm-calculators](https://github.com/brycejohnston/farm-calculators) - WordPress plugin for calculating various farming and crop related information.
 - [flower-farm-math](https://github.com/SaschaHeyer/flower-farm-math) - Zero-dependency JavaScript library for flower farm and farmer-florist math: wedding stem counts, costs-up CSA bouquet pricing, and a bloom-to-sales weekly reconciliation of stems cut vs. promised by variety.
 - [lagarlab-wine-calculators](https://github.com/sebas2036/lagarlab-wine-calculators) - MIT-licensed, zero-dependency JavaScript library for winemaking calculations: molecular SO₂ and metabisulfite dose from pH, Brix to specific gravity conversion, and wine alcohol (ABV).
+- [MistCulture CEA Formulas](https://github.com/MistCulture/cea-formulas) - MIT-licensed reference implementations of hydroponic stoichiometry, Magnus-Tetens leaf-offset VPD, and PAR/DLI equations, paired with 31 free browser-private calculators at [mistculture.com/tools](https://mistculture.com/tools/).
 - [mycro-grow](https://github.com/SaschaHeyer/mycro-grow) - JavaScript library and CLI for gourmet mushroom cultivation math: substrate hydration, spawn ratio, biological-efficiency yield, and batch economics.
 - [yard-material-coverage-data](https://github.com/demi-valerith/yard-material-coverage-data) - Open landscape material coverage, density, and bag conversion data with a reusable calculator component.
 

@@ -116,6 +116,7 @@ Country and location-specific reference data for markets, land records, and grow
 
 - [massachusetts-frost-dates-zones](https://github.com/sackio/massachusetts-frost-dates-zones) - CC BY 4.0 CSV datasets of Massachusetts frost dates from NOAA normals and USDA hardiness zones for towns and villages.
 - [US Farmers Market Statistics](https://harvestlymarkets.com/farmers-market-statistics/) - USDA-derived state-by-state farmers market counts and SNAP/EBT and organic-vendor statistics, with CC BY 4.0 CSV/JSON downloads.
+- [US Raised Bed Garden Dataset](https://github.com/123mason123/us-raised-bed-garden-dataset) - CC BY 4.0 CSV datasets of 100 garden crops (spacing, root depth, sun, frost tolerance, companion pairs), USDA Zone 3-10 frost windows, and ALS PS 20-25 dressed lumber raised-bed soil math from university Extension sources.
 - [USDA Market Prices](https://juantorresmi.github.io/usda-market-prices/) - Daily USDA boxed beef, pork and fed cattle prices by cut and region, with history since 2020 and free CSV downloads, in English and Spanish.
 
 ## Data Standardization, Interoperability and APIs

@@ -74,6 +74,7 @@ Contributions welcome! Please follow the [contributing guidelines](https://githu
 - [CroptimizR](https://github.com/SticsRPacks/CroptimizR) - R package for parameter estimation and uncertainty analysis of crop models.
 - [DSSAT](https://github.com/DSSAT/dssat-csm-os) - Decision Support System for Agrotechnology Transfer cropping system model.
 - [Epicrop.jl](https://codeberg.org/adamhsparks/Epicrop.jl) - Crop disease epidemic simulation using a compartmental (HLIP) model, in Julia.
+- [Field Book](https://github.com/PhenoApps/Field-Book) - Open-source Android app for collecting phenotypic data in field research plots.
 - [FielDHub](https://github.com/DidierMurilloF/FielDHub) - R/Shiny app for designing agricultural field experiments.
 - [Open Plant Pathology](https://openplantpathology.netlify.app/) - A community that values open data and computational tools for advancing epidemiology and pathogen population biology and ecology.
 - [Phenomenal](https://github.com/openalea/phenomenal) - 3D plant phenotyping and organ segmentation from multi-view images.

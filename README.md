@@ -18,6 +18,7 @@ Contributions welcome! Please follow the [contributing guidelines](https://githu
   - [Research and General Data](#research-and-general-data)
   - [Regional Data](#regional-data)
     - [India](#india)
+    - [Japan](#japan)
     - [Nepal](#nepal)
     - [United States](#united-states)
 - [Data Standardization, Interoperability and APIs](#data-standardization-interoperability-and-apis)
@@ -107,6 +108,10 @@ Country and location-specific reference data for markets, land records, and grow
 - [India Agri Export Price Index](https://nidhi-bhai.github.io/india-agri-export-prices/) - Weekly reference prices for Indian agri exports (USD/kg from UN Comtrade, INR/quintal mandi prices from Agmarknet) with sources, an append-only history and CSV/JSON downloads.
 - [India Land Data](https://github.com/Vyzma-AI/india-land-data) - Official land-record portals for 11 Indian states and Indian land area units (gunta, bigha, kanal and others) with state variations, as CC BY 4.0 JSON.
 - [VarshaKrishi Field NDVI](https://www.varshakrishi.com/open-data) - One year of Sentinel-2 NDVI for a farm field near Katol, India, with field-level cloud and haze flags (CC BY 4.0, CSV/JSON).
+
+#### Japan
+
+- [Japanese Tea Production Data](https://github.com/carrabre/japanese-tea-production-data) - 100-year Japanese green tea (aracha) production and farmland area (1926–2025), prefecture tencha output, Kyoto auction price ratios, and monthly powdered tea exports compiled from MAFF Crop Statistics (e-Stat), Kyoto Prefecture, and the Japan Tea Export Promotion Council, as PDL 1.0 / CC BY 4.0 CSV and JSON.
 
 #### Nepal
 

@@ -177,7 +177,7 @@ Country and location-specific reference data for markets, land records, and grow
 - [AgOpenGPS](https://github.com/AgOpenGPS-Official/AgOpenGPS) - Ag precision mapping and section control software.
 - [Farm Hack](https://farmhack.org/tools) - Worldwide community of farmers that build and modify our own tools.
 - [Farm-Data-Relay-System](https://github.com/timmbogner/Farm-Data-Relay-System) - System using ESP-NOW, LoRa, and other protocols to transport sensor data in remote areas without relying on WiFi.
-- [insect-monitor](https://github.com/Duron204/insect-monitor) - Raspberry Pi + YOLO11 + ONNX pest monitoring system with local edge inference, alerts, statistics, and reports (FastAPI + Vue 3).
+- [insect-monitor](https://github.com/Duron204/insect-monitor) - Early-stage pest monitoring system for Raspberry Pi 5 with local YOLO11 detection, alerts, statistics and reports. The web interface is in Chinese only; the model weights are AGPL-3.0.
 - [Mycodo](https://github.com/kizniche/Mycodo) - Environmental monitoring and regulation for mushrooms, hydroponics and greenhouses.
 - [Open Agriculture Foundation](https://github.com/OpenAgricultureFoundation) -  Open Source ecosystem of technologies that enable and promote transparency, networked experimentation, education, and hyper-local production.
 - [Open hydroponics](https://openhydroponics.com/) - Fully Automated Hydroponic OS

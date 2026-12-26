@@ -117,6 +117,7 @@ Country and location-specific reference data for markets, land records, and grow
 
 - [massachusetts-frost-dates-zones](https://github.com/sackio/massachusetts-frost-dates-zones) - CC BY 4.0 CSV datasets of Massachusetts frost dates from NOAA normals and USDA hardiness zones for towns and villages.
 - [US Farmers Market Statistics](https://harvestlymarkets.com/farmers-market-statistics/) - USDA-derived state-by-state farmers market counts and SNAP/EBT and organic-vendor statistics, with CC BY 4.0 CSV/JSON downloads.
+- [US Frost Dates by NOAA Station](https://github.com/sssajibsaha/us-frost-dates) - Median and cautious (10%) freeze dates for 2,357 NOAA stations from 1991-2020 Climate Normals, CC BY 4.0.
 - [USDA Market Prices](https://juantorresmi.github.io/usda-market-prices/) - Daily USDA boxed beef, pork and fed cattle prices by cut and region, with history since 2020 and free CSV downloads, in English and Spanish.
 
 ## Data Standardization, Interoperability and APIs

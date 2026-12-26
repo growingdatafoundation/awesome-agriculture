@@ -1,0 +1,12 @@
+# Monthly updates for the pinned GitHub Actions. Hugo itself (HUGO_VERSION and
+# HUGO_SHA256 in workflows/pages.yml) isn't covered and is updated by hand.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    target-branch: "staging"
+    schedule:
+      interval: "monthly"
+    groups:
+      actions:
+        patterns: ["*"]

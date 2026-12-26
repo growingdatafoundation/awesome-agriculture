@@ -166,6 +166,7 @@ Country and location-specific reference data for markets, land records, and grow
 
 - [AI Segmentation by TerraLab](https://github.com/TerraLabAI/QGIS_AI-Segmentation) - QGIS imagery segmentation plugin with local interactive processing and optional hosted processing with free-tier limits.
 - [QGIS](https://qgis.org) - QGIS is a free, open source, cross platform (lin/win/mac) geographical information system.
+- [TractTape](https://tracttape.turleydesigns.com/) - Free in-browser tool to measure fields and parcels on satellite imagery and open or export KML/KMZ; closed source, with an optional paid Pro tier.
 
 ### Shapefiles
 

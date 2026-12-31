@@ -118,6 +118,7 @@ Country and location-specific reference data for markets, land records, and grow
 - [massachusetts-frost-dates-zones](https://github.com/sackio/massachusetts-frost-dates-zones) - CC BY 4.0 CSV datasets of Massachusetts frost dates from NOAA normals and USDA hardiness zones for towns and villages.
 - [US Farmers Market Statistics](https://harvestlymarkets.com/farmers-market-statistics/) - USDA-derived state-by-state farmers market counts and SNAP/EBT and organic-vendor statistics, with CC BY 4.0 CSV/JSON downloads.
 - [USDA Market Prices](https://juantorresmi.github.io/usda-market-prices/) - Daily USDA boxed beef, pork and fed cattle prices by cut and region, with history since 2020 and free CSV downloads, in English and Spanish.
+- [VeriBulletin Spray Window & Cutoffs](https://spraywindow.veribulletin.com/) - US agricultural herbicide spray-window index combining public-domain NOAA/NWS hourly boundary-layer forecasts (`api.weather.gov`) with state extension dicamba cutoff dates and 85F/inversion rules; free public web index and keyless OpenAPI 3.1 JSON/RSS/Atom feeds, with optional paid Pro alert subscriptions.
 
 ## Data Standardization, Interoperability and APIs
 
